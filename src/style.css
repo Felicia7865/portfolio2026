@@ -56,7 +56,8 @@
 
 
 /* ---------- Nav ---------- */
-site-nav { display: block; }
+site-nav,
+site-footer { display: block; }
 
 .nav {
   display: flex;

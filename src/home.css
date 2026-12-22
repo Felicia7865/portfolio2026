@@ -169,3 +169,26 @@
   .footer__meta { justify-self: start; text-align: left; }
   .footer__social { justify-content: flex-start; }
 }
+
+/* Scroll reveal */
+.reveal-ready:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(16px);
+}
+.reveal-ready {
+  transition: opacity 500ms ease-out, transform 500ms ease-out;
+}
+.reveal-ready.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-ready,
+  .reveal-ready:not(.is-visible),
+  .reveal-ready.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

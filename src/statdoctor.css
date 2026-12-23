@@ -1,49 +1,18 @@
-/* StatDoctor case study. Sizes follow the 1440px Figma frame. */
-
-/* 1. Base */
 .statdoctor {
   --statdoctor-blue: #0139f4;
   --statdoctor-navy: #000551;
-  --statdoctor-gap: clamp(2rem, 5.5vw, 5rem);
-  margin: 0;
-  overflow-x: clip;
-  background: var(--color-bg);
-  color: var(--color-text);
-  font: clamp(1rem, 2.08vw, 1.875rem) / var(--leading-body) var(--font-accent);
-  letter-spacing: 0.5px;
+  --cs-accent: var(--statdoctor-blue);
+  --cs-surface: var(--statdoctor-navy);
+  --cs-hero-surface: #003fff;
+  --cs-label-color: #5d5d5d;
 }
-.statdoctor *, .statdoctor *::before, .statdoctor *::after { box-sizing: border-box; }
-.statdoctor img { display: block; max-width: 100%; }
-.statdoctor p { margin: 0 0 var(--space-16); }
-.statdoctor h1, .statdoctor h3 { font-family: var(--font-accent); font-weight: 600; line-height: var(--leading-heading); }
-.statdoctor h1 { margin: 0 0 var(--space-16); font-size: clamp(2rem, 3.33vw, 3rem); }
-.statdoctor h3 { margin: clamp(1.5rem, 2.78vw, 2.5rem) 0 var(--space-12); font-size: clamp(1.5rem, 2.78vw, 2.5rem); }
-.statdoctor a:focus-visible { outline: 2px solid var(--statdoctor-blue); outline-offset: 3px; }
 
-/* 2. Layout and labels */
-.statdoctor-col { width: min(74rem, 100% - 3rem); margin: var(--statdoctor-gap) auto; }
-.statdoctor-label {
-  margin: clamp(2rem, 4vw, 3.5rem) 0 var(--space-12);
-  color: #5d5d5d;
-  font: 600 clamp(1rem, 1.8vw, 1.625rem) / var(--leading-heading) var(--font-sans); 
-}
-.statdoctor-col > .statdoctor-label:first-child { margin-top: 0; }
-
-/* 3. Hero and intro */
-.statdoctor-hero {
-  display: grid;
-  place-items: center;
-  min-height: clamp(16rem, 39.5vw, 35.5rem);
-  margin-bottom: clamp(2rem, 5.2vw, 4.7rem);
-  background: #003fff;
-}
-.statdoctor .statdoctor-hero img { width: min(26.7rem, 60%); color: #fff; text-align: center; }
 .statdoctor-org {
   display: flex;
   align-items: center;
   gap: var(--space-12);
   color: #292929;
-  font: 600 clamp(1.25rem, 2.78vw, 2.5rem) / 1.2 var(--font-sans);
+  font: 600 clamp(1.25rem, 2.75vw, 2.5rem) / 1.2 var(--font-sans);
 }
 .statdoctor-org img { width: 1.35em; height: 1.35em; border-radius: 4px; }
 .statdoctor-overview {
@@ -53,59 +22,36 @@
   background: #84848447;
 }
 
-/* 4. Impact stats */
-.statdoctor-stats {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: var(--space-32);
-  margin-top: var(--space-32);
-  text-align: center;
-}
-.statdoctor-stats p { font: 600 clamp(1rem, 2.08vw, 1.875rem) / 1.2 var(--font-sans); }
+.statdoctor-stats p { font: 600 clamp(1rem, 2vw, 1.875rem) / 1.2 var(--font-sans); }
 .statdoctor-stats strong {
   display: block;
   color: var(--statdoctor-navy);
-  font: 400 clamp(4rem, 8.9vw, 8rem) / 1.1 "Delicious Handrawn", cursive;
+  font: 400 clamp(4rem, 8.75vw, 8rem) / 1.1 "Delicious Handrawn", cursive;
   rotate: -1.4deg;
 }
 .statdoctor-stats .is-after strong { color: var(--statdoctor-blue); }
-.statdoctor .statdoctor-arrow { width: clamp(4rem, 8.2vw, 7.4rem); flex: none; }
-.statdoctor-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.statdoctor-arrow { width: clamp(4rem, 8.2vw, 7.25rem); flex: none; }
 
-/* 5. Problem */
 .statdoctor-problem {
   padding-top: clamp(2rem, 6vw, 5.5rem);
   border-top: 4px solid #0b3d1c;
-  font-size: clamp(1.125rem, 2.22vw, 2rem);
+  font-size: clamp(1.125rem, 2.2vw, 2rem);
   text-align: center;
 }
-.statdoctor-row {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: var(--space-24);
-  margin-bottom: var(--space-32);
-  text-align: left;
+.statdoctor-mark {
+  width: clamp(5rem, 11vw, 10rem);
+  aspect-ratio: 1;
+  object-fit: contain;
+  flex: none;
 }
-.statdoctor-row p { max-width: 35rem; margin: 0; }
-.statdoctor-row--reverse { flex-direction: row-reverse; text-align: right; }
-.statdoctor-row--reverse p { max-width: 25rem; }
-.statdoctor .statdoctor-mark { width: clamp(5rem, 11vw, 10rem); aspect-ratio: 1; object-fit: contain; flex: none; }
-.statdoctor .statdoctor-arrow--curve { margin: -2rem auto 0; translate: 8rem; }
+.statdoctor-arrow--curve { margin: -2rem auto 0; translate: 8rem; }
 
-/* 6. Challenges and approach */
-.statdoctor-challenges {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: clamp(1.5rem, 4.8vw, 4.3rem);
-  margin: var(--space-48) 0;
-  padding: 0;
-  list-style: none;
-  font: clamp(1rem, 1.67vw, 1.5rem) / 1.2 var(--font-sans);
-  text-align: center;
+.statdoctor-icon {
+  width: min(12.5rem, 100%);
+  aspect-ratio: 1;
+  object-fit: contain;
+  margin: 0 auto var(--space-12);
 }
-.statdoctor .statdoctor-icon { width: min(12.5rem, 100%); aspect-ratio: 1; object-fit: contain; margin: 0 auto var(--space-12); }
 .statdoctor .statdoctor-question {
   width: fit-content;
   margin-inline: auto;
@@ -113,60 +59,23 @@
   border-radius: 999px;
   background: #4a83ff;
   color: #fff;
-  font-size: clamp(1rem, 1.67vw, 1.5rem);
+  font-size: clamp(1rem, 1.65vw, 1.5rem);
   font-weight: 500;
   text-align: center;
 }
 
-/* 7. Design decisions */
-.statdoctor-decision { margin-top: clamp(2.5rem, 4.2vw, 3.75rem); }
-.statdoctor-decision p { font: clamp(1rem, 1.53vw, 1.375rem) / var(--leading-body) var(--font-sans); }
-.statdoctor .statdoctor-panel { width: 100%; border-radius: var(--space-24); }
-
-/* 8. Gallery carousel */
-.statdoctor-gallery {
-  display: flex;
-  gap: var(--space-24);
-  margin: 40px 0;
-  padding: var(--space-8) var(--space-32);
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-  scrollbar-width: none;
+.statdoctor-next img {
+  width: 100%;
+  aspect-ratio: 65 / 44;
+  object-fit: cover;
+  border-radius: 2.5rem;
+  background: #181818;
 }
-.statdoctor-gallery::-webkit-scrollbar { display: none; }
-.statdoctor-slide {
-  display: flex;
-  flex: 0 0 min(57.5rem, 86vw);
-  justify-content: center;
-  align-items: center;
-  padding: var(--space-24);
-  border-radius: 1.75rem;
-  background: var(--statdoctor-navy);
-  scroll-snap-align: center;
-}
-.statdoctor-slide img { width: 100%; max-height: 33.75rem; object-fit: contain; border-radius: var(--space-8); }
 
-/* 9. Next project */
-.statdoctor-next {
-  display: grid;
-  grid-template-columns: 450fr 650fr;
-  gap: clamp(2rem, 6.8vw, 6rem);
-  align-items: center;
-  font-size: clamp(1rem, 1.67vw, 1.5rem);
-  line-height: 1.2;
-}
-.statdoctor-next img { width: 100%; aspect-ratio: 65 / 44; object-fit: cover; border-radius: 2.5rem; background: #181818; }
-
-/* 10. Phones */
 @media (max-width: 640px) {
-  .statdoctor-challenges, .statdoctor-next { grid-template-columns: 1fr; }
-  .statdoctor-gallery { gap: var(--space-16); padding-inline: var(--space-16); }
-  .statdoctor-slide { padding: var(--space-16); }
-  .statdoctor-slide img { max-height: 20rem; }
-  .statdoctor .statdoctor-arrow--curve { translate: none; }
-  .statdoctor .statdoctor-icon { width: 8rem; }
+  .statdoctor-arrow--curve { translate: none; }
+  .statdoctor-icon { width: 8rem; }
   .statdoctor-stats { gap: var(--space-12); }
   .statdoctor-stats strong { font-size: 3.5rem; }
-  .statdoctor .statdoctor-stats .statdoctor-arrow { width: 3rem; }
+  .statdoctor-arrow { width: 3rem; }
 }

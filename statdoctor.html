@@ -6,125 +6,121 @@
   <title>StatDoctor case study | Felicia</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Delicious+Handrawn&display=swap" />
   <link rel="stylesheet" href="/src/style.css" />
+  <link rel="stylesheet" href="/src/case-study.css" />
   <link rel="stylesheet" href="/src/statdoctor.css" />
 </head>
-<body class="statdoctor">
+<body class="cs-page statdoctor">
 
   <main>
-  <div class="statdoctor-hero-wrap">
-    <!-- <a class="statdoctor-back" href="/">← Back</a> -->
-
-    <header class="statdoctor-hero">
+    <header class="cs-hero statdoctor-hero">
       <img src="/src/assets/statdoctor/logo-white.svg" alt="StatDoctor" />
     </header>
-  </div>
 
-    <section class="statdoctor-col">
+    <section class="cs-col">
       <!-- TODO: your Figma still says HEADLINE -->
       <h1>HEADLINE</h1>
       <p class="statdoctor-org"><img src="/src/assets/gfp%20logo.png" alt="" />Growth For Purpose</p>
-      <h2 class="statdoctor-label">tl;dr</h2>
+      <h2 class="cs-label">tl;dr</h2>
       <p>StatDoctor is a marketplace connecting locum doctors directly with hospitals.</p>
       <p>I led a mobile-first redesign of the doctor onboarding experience, rethinking how doctors sign up, verify their details and get started on the platform.</p>
       <!-- Grey block in Figma: overview mockup or video -->
       <div class="statdoctor-overview"></div>
     </section>
 
-    <section class="statdoctor-col">
-      <h2 class="statdoctor-label">my impact</h2>
+    <section class="cs-col">
+      <h2 class="cs-label">my impact</h2>
       <p>After my work, StatDoctor showed strong signs in their onboarding and activation rates.</p>
-      <div class="statdoctor-stats">
+      <div class="cs-stats statdoctor-stats">
         <p><strong>200+</strong> doctors</p>
-        <img class="statdoctor-arrow" src="/src/assets/arrow-right.svg" alt="" /><span class="statdoctor-sr">grew to</span>
+        <img class="statdoctor-arrow" src="/src/assets/arrow-right.svg" alt="" /><span class="cs-sr-only">grew to</span>
         <p class="is-after"><strong>700+</strong> doctors</p>
       </div>
     </section>
 
-    <section class="statdoctor-col statdoctor-problem">
-      <div class="statdoctor-row">
+    <section class="cs-col statdoctor-problem">
+      <div class="cs-row">
         <img class="statdoctor-mark" src="/src/assets/statdoctor/app%20icon.png" alt="StatDoctor app icon" />
         <p>As an early-stage startup, StatDoctor needed to grow its network of doctors</p>
       </div>
       <img class="statdoctor-arrow statdoctor-arrow--curve" src="/src/assets/arrow-curve.svg" alt="" />
-      <div class="statdoctor-row statdoctor-row--reverse">
+      <div class="cs-row cs-row--reverse">
         <img class="statdoctor-mark" src="/src/assets/statdoctor/problem%20blocked.png" alt="" />
         <p>But the existing onboarding experience was getting in the way</p>
       </div>
       <p><strong>Downloads were coming in, but doctors weren’t making it through sign-up.</strong></p>
     </section>
 
-    <section class="statdoctor-col">
-      <h2 class="statdoctor-label">why was that?</h2>
+    <section class="cs-col">
+      <h2 class="cs-label">why was that?</h2>
       <p>An audit of the existing onboarding journey revealed these 3 key challenges…</p>
-      <ul class="statdoctor-challenges">
+      <ul class="cs-challenges">
         <li><img class="statdoctor-icon" src="/src/assets/statdoctor/challenge-1.png" alt="" />Signing up felt like filling out a lengthy job application</li>
         <li><img class="statdoctor-icon" src="/src/assets/statdoctor/challenge-2.png" alt="" />Sensitive documents were requested before establishing trust</li>
         <li><img class="statdoctor-icon" src="/src/assets/statdoctor/challenge-3.png" alt="" />Navigating endless form fields with poor data validation and little guidance</li>
       </ul>
-      <h2 class="statdoctor-label">here’s how i approached it…</h2>
+      <h2 class="cs-label">here’s how i approached it…</h2>
       <p>Rather than simply shortening the flow, I focused on guiding doctors through each step, collecting information progressively and building confidence.</p>
       <p>I kept coming back to one question…</p>
       <p class="statdoctor-question">How can we make signing up feel effortless, even for the busiest doctors?</p>
       <p>Beyond speed, I wanted to make joining feel simple and trustworthy.</p>
     </section>
 
-    <section class="statdoctor-col">
-      <h2 class="statdoctor-label">key design decisions</h2>
+    <section class="cs-col">
+      <h2 class="cs-label">key design decisions</h2>
       <p>With that in mind, these 3 pivotal decisions upgraded StatDoctor from frustration to frictionless.</p>
 
-      <article class="statdoctor-decision">
-        <img class="statdoctor-panel" src="/src/assets/statdoctor/decision 1.png" alt="Contact details, welcome and name entry screens" />
+      <article class="cs-decision">
+        <img src="/src/assets/statdoctor/decision 1.png" alt="Contact details, welcome and name entry screens" />
         <h3>Prioritising the essentials</h3>
         <p>The first few screens of an app’s onboarding make or break the user’s experience. The lengthy form was a major friction and drop-off point. To solve that, I broke the journey into smaller, manageable steps, stripping the initial sign-up screen back to email, mobile and full name.</p>
       </article>
 
-      <article class="statdoctor-decision">
-        <img class="statdoctor-panel" src="/src/assets/statdoctor/decision 2.png" alt="Experience level, specialty and work location screens" />
+      <article class="cs-decision">
+        <img src="/src/assets/statdoctor/decision 2.png" alt="Experience level, specialty and work location screens" />
         <h3>Creating a more personalised experience</h3>
         <p>No doctor is the same. Some are more experienced, some are specialised, others are new to locum work. Personalising the experience, especially during onboarding, builds a sense of trust and later delivers an early a-ha moment. I was very intentional with the questions asked and their order: each one implicitly builds the user’s initial profile and personalises their first-time experience once they reach the home screen.</p>
       </article>
 
-      <article class="statdoctor-decision">
-        <img class="statdoctor-panel" src="/src/assets/statdoctor/decision 3.png" alt="AHPRA register check, matching results and data security screens" />
+      <article class="cs-decision">
+        <img src="/src/assets/statdoctor/decision 3.png" alt="AHPRA register check, matching results and data security screens" />
         <h3>Finally, letting the AHPRA number do the heavy lifting</h3>
         <p>Every registered Australian doctor and health practitioner has a unique AHPRA number. After discussing it with the founder, an AHPRA API key allows automatic matching against the register using the full name entered at the beginning. This builds an early sense of trust and delivers an early a-ha moment, removing the friction of doctors needing to recall or enter their AHPRA number.</p>
       </article>
     </section>
 
-    <section class="statdoctor-col">
-      <h2 class="statdoctor-label">my impact</h2>
+    <section class="cs-col">
+      <h2 class="cs-label">my impact</h2>
       <p>After all those changes, StatDoctor showed strong signs in their onboarding and activation rates.</p>
-      <div class="statdoctor-stats">
+      <div class="cs-stats statdoctor-stats">
         <p><strong>200+</strong> doctors</p>
-        <img class="statdoctor-arrow" src="/src/assets/arrow-right.svg" alt="" /><span class="statdoctor-sr">grew to</span>
+        <img class="statdoctor-arrow" src="/src/assets/arrow-right.svg" alt="" /><span class="cs-sr-only">grew to</span>
         <p class="is-after"><strong>700+</strong> doctors</p>
       </div>
     </section>
 
-    <section class="statdoctor-col">
-      <h2 class="statdoctor-label">what this taught me</h2>
+    <section class="cs-col">
+      <h2 class="cs-label">what this taught me</h2>
       <p>This project gave me the opportunity to use AI as a part of the design process, using it to rapidly prototype initial ideas and flows before refining the experience and design in Figma.</p>
       <p>It also continued to teach me how powerful an onboarding experience can be when designed with value, trust and personalisation.</p>
     </section>
 
-    <div class="statdoctor-gallery" aria-label="StatDoctor visuals carousel">
-      <div class="statdoctor-slide">
-      <img src="/src/assets/statdoctor/design%20system.png" alt="Design system foundations: spacing, type and colour" />
-    </div>
-
-    <div class="statdoctor-slide">
-      <img src="/src/assets/statdoctor/EARLY%20WORK.png" alt="Early sketches, concepts and user flows" />
+    <div class="cs-gallery" aria-label="StatDoctor visuals carousel">
+      <div class="cs-slide">
+        <img src="/src/assets/statdoctor/design%20system.png" alt="Design system foundations: spacing, type and colour" />
       </div>
 
-    <div class="statdoctor-slide">
-      <img src="/src/assets/statdoctor/VP%20screens.png" alt="Four onboarding value screens" />
+      <div class="cs-slide">
+        <img src="/src/assets/statdoctor/EARLY%20WORK.png" alt="Early sketches, concepts and user flows" />
+      </div>
+
+      <div class="cs-slide">
+        <img src="/src/assets/statdoctor/VP%20screens.png" alt="Four onboarding value screens" />
+      </div>
     </div>
-  </div>
 
-
-    <section class="statdoctor-col statdoctor-next">
+    <section class="cs-col cs-next statdoctor-next">
       <div>
-        <h2 class="statdoctor-label">That’s how I approached this problem…</h2>
+        <h2 class="cs-label">That’s how I approached this problem…</h2>
         <p>This project was about helping busy doctors get started with less friction and more confidence.</p>
         <!-- Add href when case study #2 exists -->
         <p><a>Here’s another project where I tackled a different design challenge…</a></p>
@@ -133,9 +129,9 @@
     </section>
   </main>
 
-  <site-footer data-reveal></site-footer>
+  <script type="module" src="/src/main.js"></script>
 
-<script type="module" src="/src/main.js"></script>
+  <site-footer data-reveal></site-footer>
 
 </body>
 </html>

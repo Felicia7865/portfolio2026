@@ -3,7 +3,7 @@ import logo from '../assets/logo.png'
 class SiteFooter extends HTMLElement {
   connectedCallback() {
     this.innerHTML = `
-      <footer class="footer home-wrap">
+      <footer class="footer">
         <div class="footer__top">
           <a class="footer__brand" href="/">
             <span class="doodle footer__logo"><img src="${logo}" alt="" loading="lazy" /></span>
@@ -28,8 +28,8 @@ class SiteFooter extends HTMLElement {
           </div>
         </div>
         <div class="footer__legal">
-          <span font-size="12px">© 2026 felicia yip. all rights reserved.</span>
-          <span font-size="12px">made with ♥ &amp; matcha lattes</span>
+          <span>© 2026 felicia yip. all rights reserved.</span>
+          <span>made with ♥ &amp; matcha lattes</span>
         </div>
       </footer>
     `

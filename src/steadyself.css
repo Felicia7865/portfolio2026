@@ -14,8 +14,14 @@
 .steadyself-hero { position: relative; overflow: hidden; min-height: 0; aspect-ratio: 1440 / 605; }
 .steadyself-hero img { position: absolute; top: 16.2%; left: 26.4%; width: 47.3%; height: auto; }
 
-.steadyself-brand { display: flex; align-items: center; gap: var(--space-12); font: clamp(1.5rem, 2.7vw, 2.4rem) / 1 "DM Serif Display", serif; }
-.steadyself-brand img { width: 1.36em; }
+.steadyself-brand { 
+    display: flex; 
+    align-items: center; 
+    gap: var(--space-12); 
+    font: 600 clamp(1.25rem, 2.75vw, 2.5rem) / 1.2 var(--font-sans);
+}
+
+    .steadyself-brand img { width: 1.36em; }
 
 .steadyself-screens { display: grid; grid-template-columns: repeat(3, minmax(0, 20.9rem)); justify-content: center; gap: clamp(0.75rem, 3.4vw, 3rem); margin: 40px 0; }
 .steadyself-screens img { width: 100%; height: auto; }
@@ -37,9 +43,32 @@
 .steadyself-panic { display: grid; margin: 0 0 40px; overflow: hidden; border-radius: var(--space-24); }
 .steadyself-panic > * { grid-area: 1 / 1; }
 .steadyself-panic img { width: 100%; height: 100%; min-height: 18rem; aspect-ratio: 1184 / 538; object-fit: cover; filter: brightness(0.7); }
-.steadyself-panic figcaption { position: relative; align-self: end; max-width: 45rem; padding: clamp(1rem, 3vw, 2.625rem); color: #fff; font: 600 clamp(1.25rem, 3vw, 2.75rem) / 1.2 var(--font-sans); }
-.steadyself-apps { width: min(24rem, 45%); }
+
+.steadyself-panic figcaption { 
+    position: relative; align-self: end; 
+    box-sizing: content-box;
+    max-width: 17em;
+    padding: clamp(1rem, 3vw, 2.625rem); 
+    color: #fff; 
+    font: 600 clamp(1.25rem, 3vw, 2.75rem) / 1.2 var(--font-sans); }
+
 .steadyself-logo { width: clamp(5rem, 10vw, 9rem); }
+
+.steadyself-apps { width: min(24rem, 32vw); }
+.steadyself .steadyself-calm { position: relative; width: fit-content; max-width: 100%; margin-inline: auto; gap: clamp(1.5rem, 3.75vw, 3.4rem); }
+.steadyself .steadyself-calm p { width: 25rem; }
+
+.steadyself-curve { 
+    position: absolute; 
+    top: 50%; 
+    left: calc(100% - 4rem); 
+    width: clamp(3rem, 6.5vw, 5.8rem); 
+    height: auto; 
+    rotate: -25deg;
+}
+
+.steadyself .cs-row--reverse { gap: var(--space-32); }
+.steadyself .cs-row--reverse p { max-width: 36.6rem; }
 
 .steadyself-icon { display: block; width: min(12rem, 100%); height: 12rem; margin: 0 auto var(--space-12); object-fit: contain; }
 .steadyself-issues { font-size: clamp(1rem, 1.4vw, 1.25rem); }
@@ -63,6 +92,8 @@
 @media (max-width: 640px) {
   .steadyself .cs-row { flex-direction: column; text-align: center; }
   .steadyself-apps { width: 100%; }
+  .steadyself .steadyself-calm p { width: auto; }
+  .steadyself-curve { position: static; width: 3rem; }
   .steadyself-roles { grid-template-columns: repeat(2, 1fr); }
   .steadyself-questions li { translate: none; border-radius: var(--space-24); text-align: center; }
   .steadyself-stats { gap: var(--space-12); }

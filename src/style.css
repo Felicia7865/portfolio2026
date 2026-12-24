@@ -19,7 +19,7 @@
   /* Font families (swap the real fonts in by editing one line) */
   --font-serif: "Fjord One", Georgia, serif;
   --font-sans: "PP Mori", system-ui, sans-serif;
-  --font-accent: "Nohemi", var(--font-sans);
+  --font-accent: "Nohemi";
 
   /* Type scale: 4pt system, 16px minimum, set in rem */
   --text-16: 1rem;

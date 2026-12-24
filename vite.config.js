@@ -11,6 +11,7 @@ export default defineConfig({
         main: page('./index.html'),
         statdoctor: page('./statdoctor.html'),
         steadyself: page('./steadyself.html'),
+        about: page ('./about.html'),
       },
     },
   },

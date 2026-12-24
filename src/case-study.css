@@ -10,12 +10,18 @@
 }
 
 .cs-page p { margin: 0 0 var(--space-16); }
+
 .cs-page :is(h1, h3) {
   font-family: var(--font-accent);
   font-weight: 600;
   line-height: var(--leading-heading);
 }
-.cs-page h1 { margin: 0 0 var(--space-16); font-size: clamp(2rem, 3.25vw, 3rem); }
+
+.cs-page h1 { 
+  margin: 0 0 var(--space-16); 
+  font-size: clamp(2rem, 3.25vw, 3rem); 
+}
+
 .cs-page h3 {
   margin: clamp(1.5rem, 2.75vw, 2.5rem) 0 var(--space-12);
   font-size: clamp(1.5rem, 2.75vw, 2.5rem);
@@ -33,7 +39,9 @@
 .cs-col {
   width: min(68rem, 100% - 3rem);
   margin: 40px auto;
+  gap: var(--space-24); 
 }
+
 
 .cs-label {
   margin: clamp(2rem, 4vw, 3.5rem) 0 var(--space-12);

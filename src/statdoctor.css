@@ -44,7 +44,11 @@
   object-fit: contain;
   flex: none;
 }
-.statdoctor-arrow--curve { margin: -2rem auto 0; translate: 8rem; }
+.statdoctor-arrow--curve { 
+  margin: -5rem auto 0; 
+  translate: 16rem; 
+  rotate: -25deg;
+}
 
 .statdoctor-icon {
   width: min(12.5rem, 100%);

@@ -14,15 +14,16 @@ Use the existing global font tokens without changing them:
 
 | Role | Family and weight | Size | Line height |
 | --- | --- | --- | --- |
-| Page title (`h1`) | Nohemi 500 | 32–56px, fluid | 1.12 |
-| Decision heading (`h3`) | Nohemi 500 | 24–32px, fluid | 1.2 |
+| Page title (`h1`) | Nohemi 500 | 28–56px, fluid | 1.12 |
+| Decision heading (`h3`) | Nohemi 500 | 22–32px, fluid | 1.2 |
 | Section label (`.cs-label`) | PP Mori 600 | 16–20px, fluid | 1.3 |
-| Narrative and list copy | PP Mori 400 | 16–18px, fluid | global `--leading-body` |
+| Paragraph copy | PP Mori 400 | 18–30px, fluid | 150% |
+| Challenge/list copy | PP Mori 400 | 18–24px, fluid | 1.2 |
 | Project brand line | PP Mori 600 | 18–24px, fluid | 1.3 |
-| Stats labels and pill text | PP Mori 600 | 16–18px, fluid | 1.35 |
-| Large image callout | PP Mori 600 | 18–24px, fluid | 1.3 |
+| Stats labels | PP Mori 600 | 18–30px, fluid | 1.35 |
+| Pills and large image callouts | PP Mori 600 | 18–24px, fluid | 1.3 |
 
-At widths up to 640px, body copy stays at 16px, titles range from 28–40px, decision headings from 22–26px, and section labels stay at 16px.
+Font sizes scale continuously with the viewport rather than changing at the 640px breakpoint. On small screens, paragraph and challenge/list copy remain at 18px; section labels stay at 16px.
 
 ## Implementation scope
 

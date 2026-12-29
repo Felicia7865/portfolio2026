@@ -18,7 +18,6 @@
     display: flex; 
     align-items: center; 
     gap: var(--space-12); 
-    font: 600 clamp(1.25rem, 2.75vw, 2.5rem) / 1.2 var(--font-sans);
 }
 
     .steadyself-brand img { width: 1.36em; }
@@ -35,7 +34,6 @@
 .steadyself-grid--bottom > :nth-child(1) { aspect-ratio: 737 / 373; }
 .steadyself-grid--bottom > :nth-child(2) { aspect-ratio: 377 / 373; }
 
-.steadyself-stats p { font: 600 clamp(1rem, 2vw, 1.875rem) / 1.2 var(--font-sans); }
 .steadyself-stats p span { display: block; width: clamp(6rem, 16.6vw, 15rem); aspect-ratio: 1; margin-bottom: var(--space-24); border-radius: 50%; background: #535353; }
 .steadyself-arrow { width: clamp(3rem, 10vw, 9.3rem); }
 
@@ -50,7 +48,7 @@
     max-width: 17em;
     padding: clamp(1rem, 3vw, 2.625rem); 
     color: #fff; 
-    font: 600 clamp(1.25rem, 3vw, 2.75rem) / 1.2 var(--font-sans); }
+}
 
 .steadyself-logo { width: clamp(5rem, 10vw, 9rem); }
 
@@ -71,14 +69,12 @@
 .steadyself .cs-row--reverse p { max-width: 36.6rem; }
 
 .steadyself-icon { display: block; width: min(12rem, 100%); height: 12rem; margin: 0 auto var(--space-12); object-fit: contain; }
-.steadyself-issues { font-size: clamp(1rem, 1.4vw, 1.25rem); }
-
-.steadyself-roles { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-32); margin: var(--space-48) 0; padding: 0; list-style: none; text-align: center; line-height: 1.2; }
+.steadyself-roles { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-32); margin: var(--space-48) 0; padding: 0; list-style: none; text-align: center; }
 .steadyself-roles img { display: block; width: 6.25rem; height: 6.25rem; margin: 0 auto var(--space-24); object-fit: contain; }
-.steadyself .steadyself-note { color: #575757; font-size: 1.25rem; text-align: center; }
+.steadyself .steadyself-note { color: #575757; text-align: center; }
 
 .steadyself-questions { display: grid; justify-items: center; gap: var(--space-32); margin: var(--space-48) 0; padding: 0; list-style: none; }
-.steadyself-questions li { padding: var(--space-16) 1.75rem; border-radius: 99px; background: var(--steadyself-blue); color: #fff; font-family: var(--font-sans); }
+.steadyself-questions li { padding: var(--space-16) 1.75rem; border-radius: 99px; background: var(--steadyself-blue); color: #fff; }
 .steadyself-questions li:nth-child(odd) { translate: -3rem; }
 .steadyself-questions li:nth-child(2) { translate: 4rem; }
 

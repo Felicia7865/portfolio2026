@@ -19,7 +19,7 @@
 
 .cs-page h1 { 
   margin: 0 0 var(--space-16); 
-  font-size: clamp(2rem, 3.25vw, 3rem); 
+  font-size: clamp(1.75rem, 3.25vw, 3rem); 
 }
 
 .cs-page h3 {
@@ -97,21 +97,16 @@
   scrollbar-width: none;
 }
 .cs-gallery::-webkit-scrollbar { display: none; }
+
 .cs-slide {
-  display: flex;
-  flex: 0 0 min(57.5rem, 86vw);
-  justify-content: center;
-  align-items: center;
-  padding: var(--space-24);
-  border-radius: 1.75rem;
-  background: var(--cs-surface);
+  flex: none;
   scroll-snap-align: center;
 }
 .cs-slide img {
-  width: 100%;
-  max-height: 33.75rem;
-  object-fit: contain;
-  border-radius: var(--space-8);
+  display: block;
+  width: auto;
+  max-width: none;
+  height: min(33.75rem, 45vw);
 }
 
 .cs-next {
@@ -119,7 +114,7 @@
   grid-template-columns: 450fr 650fr;
   gap: clamp(2rem, 6.8vw, 6rem);
   align-items: center;
-  font-size: clamp(1rem, 1.65vw, 1.5rem);
+  font-size: 24px;
   line-height: 1.2;
 }
 
@@ -138,6 +133,4 @@
 @media (max-width: 640px) {
   .cs-challenges, .cs-next { grid-template-columns: 1fr; }
   .cs-gallery { gap: var(--space-16); padding-inline: var(--space-16); }
-  .cs-slide { padding: var(--space-16); }
-  .cs-slide img { max-height: 20rem; }
 }

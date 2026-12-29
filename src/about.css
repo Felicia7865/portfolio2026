@@ -1,0 +1,107 @@
+/* About page only. style.css and home.css are already loaded by main.js. */
+
+/* Current page in the nav, as in Figma */
+.about .nav a[href="/about"] { font-weight: 500; }
+
+.about main section {
+  padding-block: 0;
+  margin-bottom: var(--space-96);
+  text-align: left;
+}
+
+.about .about-copy { max-width: 40rem; margin-inline: auto; }
+
+.about main :is(h1, h2) {
+  font-size: clamp(var(--text-28), 4.5vw, 2.5rem);
+  margin-bottom: var(--space-24);
+}
+
+.about .about-copy p {
+  font-size: var(--text-20);
+  margin-bottom: var(--space-32);
+}
+.about .about-copy p:last-child { margin-bottom: 0; }
+.about .intro__cloud { margin-inline: 0; }
+
+.about-hero__media {
+  width: min(100%, 20rem);
+  margin: var(--space-32) auto var(--space-48);
+}
+
+/* Sticky notes: positions are % of the cluster, so it scales as one piece */
+.notes {
+  position: relative;
+  width: min(100%, 36rem);
+  aspect-ratio: 483 / 428;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+.notes__item { position: absolute; }
+.notes__item--curious { left: 0;    top: 0;     width: 56%; z-index: 1; }
+.notes__item--people  { left: 49%;  top: 4%;    width: 52%; z-index: 2; }
+.notes__item--moments { left: 8.7%; top: 45.5%; width: 52%; z-index: 3; }
+.notes__item--pixels  { left: 57%;  top: 48.5%; width: 44%; z-index: 4; }
+.notes__item:has([aria-pressed="true"]) { z-index: 5; }
+.notes__item:has(:hover), .notes__item:has(:focus-visible) { z-index: 6; }
+
+.note {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  perspective: 700px;
+  -webkit-tap-highlight-color: transparent;
+}
+/* The image moves, the button stays put, so hover never flickers */
+.note img {
+  display: block;
+  width: 100%;
+  transform: translateY(var(--lift, 0px)) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg)) rotate(var(--spin, 0deg)) scale(var(--scale, 1));
+  filter: drop-shadow(0 2px 3px rgb(0 0 0 / 0.08));
+  transition: transform 0.25s cubic-bezier(.2, .8, .3, 1.4), filter 0.25s;
+}
+.note:hover img, .note:focus-visible img {
+  --lift: -6px;
+  filter: drop-shadow(0 10px 12px rgb(0 0 0 / 0.16));
+}
+.note:focus-visible { outline: 2px solid var(--color-text); outline-offset: 4px; }
+.note[aria-pressed="true"] img {
+  --lift: -10px;
+  --scale: 1.12;
+  --spin: -2deg;
+  filter: drop-shadow(0 16px 18px rgb(0 0 0 / 0.2));
+  animation: note-wobble 0.45s ease-out;
+}
+/* "rotate" is separate from "transform", so the wobble doesn't undo the lift */
+@keyframes note-wobble {
+  30% { rotate: 3deg; }
+  60% { rotate: -2deg; }
+}
+
+.about main .about-glimpse { text-align: center; }
+.glimpse {
+  position: relative; /* anchor for absolutely placed collage pieces */
+  display: grid;
+  place-items: center;
+  max-width: 50rem;
+  min-height: clamp(18rem, 45vw, 26rem);
+  margin: var(--space-32) auto 0;
+  border: 2px dashed #c4c4c4; /* same as the footer rule */
+  border-radius: var(--radius-card);
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 600px) {
+  .about .about-copy p { font-size: var(--text-16); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .note img { transition: none; animation: none !important; }
+  .note:hover img, .note:focus-visible img,
+  .note[aria-pressed="true"] img { --lift: 0px; --spin: 0deg; --scale: 1; }
+  .note[aria-pressed="true"] img { --scale: 1.06; }
+}

@@ -2,42 +2,83 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/public/favicon.svg"/>
+        <link rel="icon" type="image/svg+xml" href="/public/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fjord+One&display=swap" rel="stylesheet">
-    <title>portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fjord+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/about.css" />
+    <title>about · felicia</title>
   </head>
-  <body>
+  <body class="home about">
     <site-nav></site-nav>
 
-     <!-- introdcuing me -->
-      <section>
-       <!--Add in div block with hero image here!!--> 
-        <h1>hi, i'm felicia</h1>
-        <p></p>
+    <main>
+      <!-- introducing me -->
+      <section class="about-hero home-wrap">
+        <div class="media about-hero__media" style="--ratio: 1">
+          <img src="/src/assets/about/felicia-hero.png" alt="Felicia looking up at a wall of hanging lights" />
+        </div>
+        <div class="about-copy">
+          <h1>hi, i'm felicia!</h1>
+          <p>I’m a product &amp; UX/UI designer focused on creating intentional digital experiences with a bit of heart and curiosity.</p>
+          <p>I’ve contributed design work for Mamamia, led the app redesign for Understanding Zoe <em>(spoiler alert, they ended up winning a Good Design Award in 2026)</em>, and built design systems while shaping UX/UI across health and impact-led products.</p>
+          <p>Currently, looking for my next opportunity that pushes me out of my comfort zone.</p>
+        </div>
       </section>
 
-      <!-- my philsophy/values -->
-       <section class="intro home-wrap" data-reveal>
-        <h1>my philosophy/things i strongly believe in</h1>
-        
-
-       </section>
+      <!-- my philosophy/values -->
+      <section class="intro home-wrap about-values" data-reveal>
+        <div class="about-copy">
+          <h2>my philosophy/things i strongly believe in</h2>
+        </div>
+        <ul class="notes">
+          <li class="notes__item notes__item--curious">
+            <button class="note" type="button" aria-pressed="false">
+              <img src="/src/assets/about/value-1.png" alt="always stay curious" />
+            </button>
+          </li>
+          <li class="notes__item notes__item--people">
+            <button class="note" type="button" aria-pressed="false">
+              <img src="/src/assets/about/value-2.png" alt="start with the people" />
+            </button>
+          </li>
+          <li class="notes__item notes__item--moments">
+            <button class="note" type="button" aria-pressed="false">
+              <img src="/src/assets/about/value-3.png" alt="design for the moments" />
+            </button>
+          </li>
+          <li class="notes__item notes__item--pixels">
+            <button class="note" type="button" aria-pressed="false">
+              <img src="/src/assets/about/value-4.png" alt="look beyond the pixels" />
+            </button>
+          </li>
+        </ul>
+      </section>
 
       <!-- MINI ABOUT -->
       <section class="intro home-wrap" data-reveal>
-        <div class="doodle intro__cloud"><img src="/src/assets/cloud-hi.svg" alt="" loading="lazy" /></div>
-        <h1>what gives me energy</h1>
+        <div class="about-copy">
+          <div class="doodle intro__cloud"><img src="/src/assets/cloud-skating.svg" alt="" loading="lazy" /></div>
+          <h2>what gives me energy...</h2>
+          <p>I love working with good people, bringing cool things to life, making a positive impact on people's lives.</p>
+          <p>Spending quality time with family and friends, creating (period), learning and discovering new things, connecting with creative people, reading, being outside in nature.</p>
+        </div>
       </section>
 
-     <section class="intro home-wrap" data-reveal>
-        <h1>a little glimpse into my life</h1>
+      <section class="intro home-wrap about-glimpse" data-reveal>
+        <h2>a little glimpse into my life</h2>
+        <!-- COLLAGE SLOT: replace the contents of .glimpse with your photos/ephemera.
+             For free positioning, set position:absolute on each child. -->
+        <div class="glimpse">
+          <p>collage coming soon</p>
+        </div>
       </section>
+    </main>
 
     <site-footer data-reveal></site-footer>
 
     <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/about.js"></script>
   </body>
 </html>

@@ -14,15 +14,25 @@
     <site-nav></site-nav>
 
     <main class="home">
+      
       <!-- HERO -->
-      <section class="hero home-wrap" data-reveal>
-        <div class="media hero__photo hero__photo--1" style="--ratio: 216/122"><img src="/src/assets/hero-fel.png" alt="Felicia standing beside blossom trees" /></div>
-        <div class="doodle hero__butterfly"><img src="/src/assets/butterfly-animated 1.svg" alt="" /></div>
-        <h1>hi, i’m felicia!</h1>
-        <p>A designer making the complex feel simple and human*</p>
-        <a class="hero__down" href="#work" aria-label="Skip to work">↓</a>
-        <div class="doodle hero__boat"><img src="/src/assets/Boat vector.svg" alt="" /></div>
-        <div class="media hero__photo hero__photo--2" style="--ratio: 201/122"><img src="/src/assets/hero-filmphoto.png" alt="A person sitting under a tree by the water" /></div>
+      <section class="statement home-wrap">
+        <h1>
+          <span class="statement__line">
+            <img class="statement__blossom" src="/src/assets/hero-fel.png" alt="" />
+            <span>product designer</span>
+          </span>
+          <span class="statement__line">
+            <img class="statement__boat" src="/src/assets/boat.svg" alt="" />
+            <span>making experiences</span>
+            <img class="statement__sea" src="/src/assets/hero-filmphoto.png" alt="" />
+          </span>
+          <span class="statement__line">
+            <span>feel simple and human*</span>
+            <img class="statement__cloud" src="/src/assets/cloud-sitting.svg" alt="" />
+          </span>
+        </h1>
+        <a class="statement__down" href="#work" aria-label="Skip to work">↓</a>
       </section>
 
       <!-- PROJECTS -->
@@ -88,17 +98,30 @@
         </p>
       </section>
 
-      <!-- PLAY COLLAGE: empty tiles are placeholders. -->
-      <section class="home-wrap" aria-label="Play">
-        <div class="collage" data-reveal>
-          <div class="media"><img src="/src/assets/gameboy.png" alt="3D render of a handheld game console" loading="lazy" /></div>
-          <div class="media"></div> <!-- add <img> here -->
-          <div class="media"></div> <!-- add <img> here -->
-          <div class="media"><img src="/src/assets/iso-kitchen.png" alt="3D render of an isometric kitchen" loading="lazy" /></div>
-          <div class="media"></div> <!-- add <img> here -->
-          <div class="media"></div> <!-- add <img> here -->
+      <!-- PLAY -->
+      <section class="play home-wrap" aria-labelledby="play-title">
+        <div class="play__inner">
+          <h2 id="play-title">more things i’ve made</h2>
+          <div class="play__row play__row--ads">
+            <img src="/src/assets/play/uz-ad-1.png" alt="Understanding Zoe ad: The app that keeps up with me" loading="lazy" />
+            <img src="/src/assets/play/uz-ad-2.png" alt="Understanding Zoe ad: Start understanding what’s really going on" loading="lazy" />
+          </div>
+          <img class="play__banner" src="/src/assets/play/steadyself-banner.png" alt="Steadyself banner: Your co-pilot through moments of chaos" loading="lazy" />
+          <div class="play__row play__row--aso">
+            <img src="/src/assets/play/aso-1.png" alt="App store screen: Neurodivergent coaching that fits your life" loading="lazy" />
+            <img src="/src/assets/play/aso-2.png" alt="App store screen: We support all neurodivergent identities" loading="lazy" />
+            <img src="/src/assets/play/aso-3.png" alt="App store screen: Chat to our AI support coach" loading="lazy" />
+            <img src="/src/assets/play/aso-4.png" alt="App store screen: Keep everything in one place" loading="lazy" />
+          </div>
+          <video class="play__gameboy" src="/src/assets/play/gameboy.mp4" autoplay muted loop playsinline aria-label="3D render of a handheld game console"></video>
+          <div class="play__row play__row--pair">
+            <img src="/src/assets/play/robot.png" alt="3D render of a small robot with a pixel face" loading="lazy" />
+            <img src="/src/assets/play/iso-kitchen.png" alt="3D render of an isometric kitchen" loading="lazy" />
+          </div>
         </div>
-      </section>
+      </section>  
+
+
     </main>
 
     <site-footer data-reveal></site-footer>

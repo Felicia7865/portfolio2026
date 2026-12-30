@@ -27,15 +27,19 @@
 
 
 /* Brand grid: fr values are the Figma widths, so each row keeps equal heights */
-.steadyself-grid { display: grid; grid-template-columns: 336fr 810fr; gap: clamp(0.75rem, 2.6vw, 2.25rem); margin-bottom: clamp(0.75rem, 2.6vw, 2.25rem); }
-.steadyself-grid > * { width: 100%; min-width: 0; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--space-24); }
-.steadyself-grid > :nth-child(2) { aspect-ratio: 810 / 336; }
-.steadyself-grid--bottom { grid-template-columns: 737fr 377fr; }
-.steadyself-grid--bottom > :nth-child(1) { aspect-ratio: 737 / 373; }
-.steadyself-grid--bottom > :nth-child(2) { aspect-ratio: 377 / 373; }
+.steadyself-grid { display: grid; grid-template-columns: 336fr 828fr; gap: clamp(0.5rem, 1.4vw, 1.25rem); margin-bottom: clamp(0.75rem, 2.1vw, 1.875rem); }
+.steadyself-grid > * { width: 100%; min-width: 0; height: auto; aspect-ratio: 336 / 261; object-fit: cover; border-radius: var(--space-24); }
+.steadyself-grid > :nth-child(2) { aspect-ratio: 828 / 261; }
+.steadyself-grid--bottom { grid-template-columns: 822fr 342fr; }
+.steadyself-grid--bottom > :nth-child(1) { aspect-ratio: 822 / 373; }
+.steadyself-grid--bottom > :nth-child(2) { aspect-ratio: 342 / 373; }
 
-.steadyself-stats p span { display: block; width: clamp(6rem, 16.6vw, 15rem); aspect-ratio: 1; margin-bottom: var(--space-24); border-radius: 50%; background: #535353; }
-.steadyself-arrow { width: clamp(3rem, 10vw, 9.3rem); }
+.steadyself-stats p img { 
+    display: block; width: clamp(5rem, 11.6vw, 10.4rem); aspect-ratio: 1; object-fit: contain; margin: 0 auto var(--space-24); }
+    
+.steadyself-arrow { 
+    width: clamp(2rem, 10vw, 9.3rem); 
+}
 
 .steadyself-divider { display: block; width: 100%; margin-bottom: 40px; }
 .steadyself-panic { display: grid; margin: 0 0 40px; overflow: hidden; border-radius: var(--space-24); }

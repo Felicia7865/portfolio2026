@@ -180,6 +180,10 @@
   align-items: center;
 }
 
+.cs-next p {
+  font-size: 0.9em;
+}
+
 .cs-sr-only {
   position: absolute;
   width: 1px;

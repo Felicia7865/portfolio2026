@@ -9,6 +9,8 @@
   --cs-label-color: #5d5d5d;
 }
 .steadyself img { max-width: 100%; }
+.steadyself .cs-slide img { width: auto; max-width: none; }
+.steadyself .cs-gallery { padding-inline: 0; }
 
 /* Phones run past the bottom edge, as in Figma */
 .steadyself-hero { position: relative; overflow: hidden; min-height: 0; aspect-ratio: 1440 / 605; }
@@ -82,12 +84,18 @@
 .steadyself-questions li:nth-child(odd) { translate: -3rem; }
 .steadyself-questions li:nth-child(2) { translate: 4rem; }
 
-.steadyself-placeholder { background: #848484; border-radius: var(--space-24); }
-.steadyself-mvp { aspect-ratio: 1184 / 538; }
-.steadyself .cs-slide { flex-basis: min(43rem, 86vw); aspect-ratio: 688 / 456; }
 
-.steadyself-next { display: grid; place-items: center; aspect-ratio: 65 / 44; border-radius: 2.5rem; background: #003fff; }
-.steadyself-next img { width: 37.5%; }
+.steadyself-mvp { aspect-ratio: 1184 / 538; }
+
+
+.steadyself-next img {  
+    width: 100%;
+  aspect-ratio: 65 / 44;
+  object-fit: cover;
+  border-radius: 2.5rem;
+}
+
+
 
 @media (max-width: 640px) {
   .steadyself .cs-row { flex-direction: column; text-align: center; }

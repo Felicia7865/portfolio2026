@@ -270,6 +270,25 @@ body {
   line-height: var(--leading-body);
 }
 
+/* Footer "play, coming soon" */
+.footer .nav__link {
+  align-self: flex-start;
+  font-size: inherit;
+  line-height: inherit;
+}
+.footer .nav__loop {
+  width: calc(var(--w) * 0.85px);
+  height: calc(var(--h) * 0.85px);
+}
+.footer .nav__soon {
+  top: 50%;
+  bottom: auto;
+  left: calc(100% + 24px);
+  translate: 0 -50%;
+}
+
+
+
 @media (max-width: 768px) {
   .footer { padding: 30px 24px 40px; }
   .footer__top { grid-template-columns: 1fr; }

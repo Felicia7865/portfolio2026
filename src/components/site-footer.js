@@ -1,4 +1,5 @@
 import logo from '../assets/logo.png'
+import { loop } from './nav-loops.js'
 
 class SiteFooter extends HTMLElement {
   connectedCallback() {
@@ -11,14 +12,16 @@ class SiteFooter extends HTMLElement {
           </a>
           <nav class="footer__links" aria-label="Footer">
             <a href="/#work">work</a>
-            <a href="/playground">play</a>
+            <button type="button" class="nav__link nav__link--soon" aria-describedby="footer-play-soon">play${loop('play')}
+            <span class="nav__soon" id="footer-play-soon">coming soon</span>
+            </button>
             <a href="/about">about</a>
           </nav>
           <div class="footer__meta">
             <span data-clock></span>
             <div class="footer__social">
-              <!-- TODO: add your profile URLs -->
-              <a href="#https://www.instagram.com/fyip.design/" aria-label="Instagram">
+      
+              <a href="https://www.instagram.com/fyip.design/" aria-label="Instagram">
                 <svg viewBox="0 0 32 32"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg>
               </a>
               <a href="https://www.linkedin.com/in/felicia-yip/" aria-label="LinkedIn">
@@ -33,6 +36,12 @@ class SiteFooter extends HTMLElement {
         </div>
       </footer>
     `
+
+        const soon = this.querySelector('.nav__link--soon')
+    soon.addEventListener('click', () => soon.classList.add('is-open'))
+    document.addEventListener('pointerdown', (e) => {
+      if (!soon.contains(e.target)) soon.classList.remove('is-open')
+    })
   }
 }
 

@@ -181,7 +181,14 @@
 }
 
 .cs-next p {
-  font-size: 0.9em;
+  font-size: 0.75em;
+}
+
+.cs-next-arrow {
+  display: block;
+  width: clamp(6rem, 10vw, 8.5rem);
+  height: auto;
+  margin: clamp(1.5rem, 3vw, 2.5rem) 0 0 auto;
 }
 
 .cs-sr-only {

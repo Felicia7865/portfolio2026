@@ -64,13 +64,6 @@
   text-align: center;
 }
 
-.statdoctor-next img {
-  width: 100%;
-  aspect-ratio: 65 / 44;
-  object-fit: cover;
-  border-radius: 2.5rem;
-  background: #181818;
-}
 
 @media (max-width: 640px) {
   .statdoctor-arrow--curve { translate: none; }

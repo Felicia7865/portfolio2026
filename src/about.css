@@ -82,18 +82,15 @@
   60% { rotate: -2deg; }
 }
 
-.about main .about-glimpse { text-align: center; }
-.glimpse {
-  position: relative; /* anchor for absolutely placed collage pieces */
-  display: grid;
-  place-items: center;
-  max-width: 50rem;
-  min-height: clamp(18rem, 45vw, 26rem);
-  margin: var(--space-32) auto 0;
-  border: 2px dashed #c4c4c4; /* same as the footer rule */
-  border-radius: var(--radius-card);
-  color: var(--color-text-secondary);
+.about main .about-glimpse {
+  text-align: center;
 }
+
+.about main .about-glimpse img {
+  display: block;
+  margin-inline: auto;
+}
+  
 
 @media (max-width: 600px) {
   .about .about-copy p { font-size: var(--text-16); }

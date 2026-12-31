@@ -1,3 +1,7 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Delicious+Handrawn&display=swap");
+
+
 /* ---------- Fonts ---------- */
 /* PP Mori */
 @font-face { font-family: "PP Mori"; src: url("/fonts/PPMori-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -76,14 +80,80 @@ site-footer { display: block; }
 
 .nav__links--right { gap: 40px; }
 
-.nav a {
+.nav__link {
+  position: relative;
   font-family: var(--font-accent);
   font-size: var(--text-24);
   font-weight: 400;
+  line-height: var(--leading-body);
 }
 
-.nav a:hover {
+button.nav__link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: default;
+}
+
+/* Hand-drawn loop */
+.nav__loop {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(var(--w) * 1px);
+  height: calc(var(--h) * 1px);
+  max-width: none;
+  overflow: visible;
+  translate: -50% -50%;
+  pointer-events: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+/* Fade out first, then reset the line */
+.nav__loop path {
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 0s 0.2s;
+}
+
+.nav__soon {
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  translate: -50% 0;
+  rotate: -4deg;
+  font-family: "Delicious Handrawn", cursive;
+  font-size: var(--text-16);
+  line-height: 1;
+  white-space: nowrap;
   color: var(--color-text-secondary);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.nav__link:focus-visible { outline: none; }
+.nav__link:focus-visible .nav__loop,
+.nav__link.is-open .nav__loop { opacity: 1; transition: none; }
+.nav__link:focus-visible path,
+.nav__link.is-open path { stroke-dashoffset: 0; transition: stroke-dashoffset 0.35s ease-out; }
+.nav__link:focus-visible .nav__soon,
+.nav__link.is-open .nav__soon { opacity: 1; }
+
+@media (hover: hover) {
+  .nav__link:hover .nav__loop { opacity: 1; transition: none; }
+  .nav__link:hover path { stroke-dashoffset: 0; transition: stroke-dashoffset 0.35s ease-out; }
+  .nav__link:hover .nav__soon { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav__link path { transition: none !important; }
 }
 
 .nav__logo {
@@ -208,7 +278,8 @@ body {
 
   .nav { gap: 12px; padding-top: 24px; padding-inline: var(--space-24); }
   .nav__links { gap: 16px; }
-  .nav a { font-size: var(--text-16); white-space: nowrap; }
+    .nav__link { font-size: var(--text-16); white-space: nowrap; }
+  .nav__loop { width: calc(var(--w) * 0.7px); height: calc(var(--h) * 0.7px); stroke-width: 2; }
   .nav__logo { flex-shrink: 0; width: 64px; height: 64px; }
   .nav__logo img { width: 52px; }
 }

@@ -18,10 +18,10 @@ class SiteFooter extends HTMLElement {
             <span data-clock></span>
             <div class="footer__social">
               <!-- TODO: add your profile URLs -->
-              <a href="#" aria-label="Instagram">
+              <a href="#https://www.instagram.com/fyip.design/" aria-label="Instagram">
                 <svg viewBox="0 0 32 32"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg>
               </a>
-              <a href="#" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/in/felicia-yip/" aria-label="LinkedIn">
                 <svg viewBox="0 0 32 32"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v6M8 7.5v.01M12 17v-6m0 2.5c0-3.5 5-3.5 5 0V17"/></svg>
               </a>
             </div>

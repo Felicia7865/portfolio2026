@@ -111,6 +111,65 @@
 }
 
 
+/* Project card hover: outline + Figma-style cursor bubble */
+.card .media {
+  outline: 3px solid transparent;
+  outline-offset: 4px;
+  transition: outline-color 150ms ease-out;
+}
+.card__link:focus-visible .media { outline-color: var(--card-accent); }
+.card__link:focus-visible { outline: none; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.card-bubble {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 20;
+  padding: var(--space-8) var(--space-16);
+  border-radius: 4px 999px 999px 999px; /* sharp corner points at the cursor */
+  background: var(--card-accent);
+  color: #fff;
+  font-family: var(--font-accent), system-ui, sans-serif;
+  font-size: var(--text-16);
+  line-height: 1.4;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  scale: 0.6;
+  transform-origin: top left;
+  transition: opacity 120ms ease-out, scale 180ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.card-bubble.is-on { opacity: 1; scale: 1; }
+.card-bubble.is-flipped { border-radius: 999px 4px 999px 999px; transform-origin: top right; }
+
+@media (hover: hover) {
+  .card:hover .media { outline-color: var(--card-accent); }
+}
+
+/* No cursor on touch screens: label the unfinished projects instead */
+@media (hover: none) {
+  .card[data-bubble="coming soon"] { position: relative; }
+  .card[data-bubble="coming soon"]::after {
+    content: attr(data-bubble);
+    position: absolute;
+    top: var(--space-12);
+    left: var(--space-12);
+    padding: var(--space-4) var(--space-12);
+    border-radius: 4px 999px 999px 999px;
+    background: var(--card-accent);
+    color: #fff;
+    font-family: var(--font-accent), system-ui, sans-serif;
+    font-size: var(--text-16);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-bubble, .card .media { transition: none; }
+}
+
+
+
 
 /* Mini about */
 .intro { padding-block: var(--space-64) var(--space-96); text-align: center; }

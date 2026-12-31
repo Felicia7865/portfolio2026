@@ -44,3 +44,33 @@ if (clock) {
     timeZoneName: 'short',
   }).format(new Date())
 }
+
+// Project cards: a Figma-style bubble that follows the cursor
+const bubbleCards = document.querySelectorAll('.card[data-bubble]')
+
+if (bubbleCards.length) {
+  const bubble = document.createElement('div')
+  bubble.className = 'card-bubble'
+  bubble.setAttribute('aria-hidden', 'true')
+  document.body.append(bubble)
+
+  const moveBubble = ({ clientX, clientY }) => {
+    const gap = 14
+    const flip = clientX + gap + bubble.offsetWidth > document.documentElement.clientWidth
+    const x = flip ? clientX - gap - bubble.offsetWidth : clientX + gap
+    bubble.classList.toggle('is-flipped', flip)
+    bubble.style.translate = `${x}px ${clientY + gap}px`
+  }
+
+  bubbleCards.forEach((card) => {
+    card.addEventListener('pointerenter', (event) => {
+      if (event.pointerType === 'touch') return
+      bubble.textContent = card.dataset.bubble
+      bubble.style.setProperty('--card-accent', card.style.getPropertyValue('--card-accent'))
+      moveBubble(event)
+      bubble.classList.add('is-on')
+    })
+    card.addEventListener('pointermove', moveBubble)
+    card.addEventListener('pointerleave', () => bubble.classList.remove('is-on'))
+  })
+}
